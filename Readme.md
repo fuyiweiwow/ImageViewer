@@ -1,4 +1,4 @@
-This is a real simple image viewer written using C# WPF MVVM with support of :
+This is a really simple image viewer written using C# WPF MVVM with support of :
 
 1. zoom in/out with mouse wheel
 2. zoom in/out with a slide control
