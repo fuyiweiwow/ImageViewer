@@ -33,5 +33,5 @@
 
 /.vs
 /*.sln
-/bin
-/obj
+/src/bin
+/src/obj

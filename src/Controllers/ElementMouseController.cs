@@ -201,7 +201,7 @@ namespace ImageViewer.Controllers
                 return;
             }
 
-            var ttf = group.Children.FirstOrDefault(p => p is TranslateTransform) as TranslateTransform;
+            var (scf, ttf) = Utils.Utils.GetInfoInGroup(group);
 
             if (ttf is null)
             {
@@ -215,8 +215,8 @@ namespace ImageViewer.Controllers
                 return;
             }
 
-            ttf.X += postion.X - _moveStartPoint.X;
-            ttf.Y += postion.Y - _moveStartPoint.Y;
+            ttf.X += (postion.X - _moveStartPoint.X) * scf.ScaleX;
+            ttf.Y += (postion.Y - _moveStartPoint.Y) * scf.ScaleY;
             TransformInfoChanged?.Invoke(this, _transformInfo);
         }
 
