@@ -9,4 +9,4 @@ And there is a known bug not fixed: the zoom scale under 0.6 performs really bad
 
 Hope this can help u
 
-![Preview](images\Preview.png)
+![Preview](https://github.com/fuyiweiwow/ImageViewer/blob/7b194a75b275a023bfcd4d4a611a651947809be1/images/Preview.png)
